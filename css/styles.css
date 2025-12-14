@@ -5,6 +5,7 @@
   --color-headings: #1b0760;
   --color-body: #918ca4;
 }
+/* Typography */
 html {
   font-size: 62.5%;
 }
@@ -55,7 +56,7 @@ p {
 }
 
 /* Links */
-a{
+a {
   text-decoration: none;
 }
 
@@ -66,19 +67,50 @@ a{
   text-transform: uppercase;
 }
 
-
-.link-arrow::after{
-  content: '-->';
+.link-arrow::after {
+  content: "-->";
   margin-left: 5px;
   transition: margin 0.15s;
 }
 
-.link-arrow:hover::after{
+.link-arrow:hover::after {
   margin-left: 10px;
 }
 
-@media screen and (min-width:1024px){
-  .link-arrow{
+@media screen and (min-width: 1024px) {
+  .link-arrow {
     font-size: 1.5rem;
   }
+}
+
+/* Badges */
+
+.badge {
+  border-radius: 20px;
+  padding: 0.5rem 2rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge--primary{
+  background-color: var(--color-primary);
+  color:#fff;
+}
+
+.badge--secondary{
+  background-color: var(--color-secondary);
+  color:#fff;
+}
+
+.badge--small{
+  font-size: 1.6rem;
+}
+
+@media screen and (min-width: 1024px) {
+ .badge{
+  font-size: 1.5rem;
+ } 
+ .badge--small{
+  font-size: 1.2rem;
+ }
 }
