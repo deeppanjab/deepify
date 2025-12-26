@@ -324,7 +324,7 @@ a {
   color: #fff;
 }
 
-.card--primary .badge--primary{
+.card--primary .badge--primary {
   background-color: #126de4;
 }
 
@@ -367,15 +367,15 @@ a {
   position: relative;
 }
 
-.plan--popular{
+.plan--popular {
   transform: scale(1.1);
 }
 
-.plan:hover{
+.plan:hover {
   transform: scale(1.05);
 }
 
-.plan--popular:hover{
+.plan--popular:hover {
   transform: scale(1.15);
 }
 
@@ -738,18 +738,38 @@ a {
   }
 }
 
-
 /* Plans Block */
 
-.plan{
-  transition: transform .2s ease-out;
+.plan {
+  transition: transform 0.2s ease-out;
 }
 
-.block-plan .grid{
+.block-plan .grid {
   gap: 8rem 4rem;
 }
 
-.block-plan .card{
+.block-plan .card {
   max-width: 500px;
   margin: 0 auto;
+}
+
+/* Features */
+
+.feature {
+  gap: 4rem 2rem;
+  margin: 12rem 0;
+}
+
+.feature__image {
+  width: 100%;
+}
+
+.feature__heading {
+  margin: 1rem 0;
+}
+
+@media screen and (min-width: 768px) {
+  .feature:nth-of-type(even) .feature__content {
+    order: 2;
+  }
 }
